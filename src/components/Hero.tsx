@@ -4,7 +4,7 @@ import profileImage from '@/assets/profile.jpg';
 
 const Hero = () => {
   const typingTexts = [
-    'DevOps Engineer',
+    'Senior DevOps Engineer',
     'Platform Engineer',
     'Infrastructure Specialist',
     'Automation Expert',
@@ -79,7 +79,7 @@ const Hero = () => {
               <div className="relative rounded-xl overflow-hidden border-2 border-primary/50 max-w-md">
                 <img 
                   src={profileImage} 
-                  alt="Umesh Torawane - DevOps Engineer" 
+                  alt="Umesh Torawane - Senior DevOps Engineer" 
                   className="w-full h-auto object-cover"
                 />
                 {/* Overlay gradient */}

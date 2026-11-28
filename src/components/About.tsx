@@ -30,13 +30,13 @@ const About = () => {
                 <span className="text-primary font-semibold">Hi, I'm Umesh!</span>
               </p>
               <p className="text-muted-foreground">
-                A passionate <span className="text-foreground">DevOps Engineer</span> based in Copenhagen, Denmark, with expertise in building and managing cloud infrastructure at scale.
+                A passionate <span className="text-foreground">Senior DevOps Engineer</span> based in Copenhagen, Denmark, with expertise in building and managing cloud infrastructure at scale.
               </p>
               <p className="text-muted-foreground">
                 With a <span className="text-foreground">Master's in Technology Management</span> from Aalborg University and <span className="text-foreground">Bachelor's in Information Technology</span> from Pune University, I bridge the gap between technical excellence and strategic thinking.
               </p>
               <p className="text-muted-foreground">
-                Currently at <span className="text-primary">VML MAP</span>, I drive infrastructure automation, manage Kubernetes clusters with GitOps, and ensure reliable production releases.
+                Currently at <span className="text-primary">WPP Enterprise Solutions MAP</span>, I drive infrastructure automation, manage Kubernetes clusters with GitOps, and ensure reliable production releases.
               </p>
             </div>
           </div>

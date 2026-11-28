@@ -3,8 +3,8 @@ import { Calendar, MapPin, ChevronRight } from 'lucide-react';
 const Experience = () => {
   const experiences = [
     {
-      title: 'DevOps Engineer',
-      company: 'VML MAP',
+      title: 'Senior DevOps Engineer',
+      company: 'WPP Enterprise Solutions MAP',
       location: 'Copenhagen, Denmark',
       period: 'June 2024 – Present',
       status: 'current',
