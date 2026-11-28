@@ -120,6 +120,15 @@
 }
 
 @layer components {
+  /* Still scrolls sideways on narrow screens, just without a visible bar */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
   .terminal-window {
     @apply bg-card border border-border rounded-lg overflow-hidden;
     box-shadow: 

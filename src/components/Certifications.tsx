@@ -73,6 +73,11 @@ const Certifications = () => {
     return years < 8 ? `${years}y${days % 365}d` : `${years}y`;
   };
 
+  const isoDate = (date: string) => {
+    const d = new Date(date);
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  };
+
   const columns = ['NAME', 'CERTIFICATION', 'ISSUER', 'STATUS', 'AGE', 'EXPIRES'];
 
   return (
@@ -96,12 +101,12 @@ const Certifications = () => {
               <span className="text-secondary">kubectl get certifications -o wide</span>
             </p>
 
-            <div className="mt-4 overflow-x-auto">
+            <div className="mt-4 overflow-x-auto no-scrollbar">
               <table className="w-full whitespace-nowrap text-left">
                 <thead>
                   <tr className="text-muted-foreground">
                     {columns.map((column) => (
-                      <th key={column} scope="col" className="pb-2 pr-6 font-normal">
+                      <th key={column} scope="col" className="pb-2 pr-4 last:pr-0 font-normal">
                         {column}
                       </th>
                     ))}
@@ -112,15 +117,15 @@ const Certifications = () => {
                     const expired = isExpired(cert.expiryDate);
                     return (
                       <tr key={cert.code} className="hover:bg-primary/5 transition-colors">
-                        <td className="py-1 pr-6 text-primary">{cert.code.toLowerCase()}</td>
-                        <td className="py-1 pr-6 text-foreground">{cert.name}</td>
-                        <td className="py-1 pr-6 text-muted-foreground">{cert.provider}</td>
-                        <td className={`py-1 pr-6 ${expired ? 'text-terminal-red' : 'text-terminal-green'}`}>
+                        <td className="py-1 pr-4 text-primary">{cert.code.toLowerCase()}</td>
+                        <td className="py-1 pr-4 text-foreground">{cert.name}</td>
+                        <td className="py-1 pr-4 text-muted-foreground">{cert.provider}</td>
+                        <td className={`py-1 pr-4 ${expired ? 'text-terminal-red' : 'text-terminal-green'}`}>
                           {expired ? 'Expired' : 'Active'}
                         </td>
-                        <td className="py-1 pr-6 text-muted-foreground">{age(cert.issuedDate)}</td>
-                        <td className="py-1 pr-6 text-muted-foreground">
-                          {cert.expiryDate === 'N/A' ? '<none>' : cert.expiryDate}
+                        <td className="py-1 pr-4 text-muted-foreground">{age(cert.issuedDate)}</td>
+                        <td className="py-1 text-muted-foreground">
+                          {cert.expiryDate === 'N/A' ? '<none>' : isoDate(cert.expiryDate)}
                         </td>
                       </tr>
                     );
