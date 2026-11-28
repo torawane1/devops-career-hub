@@ -4,7 +4,7 @@ const Experience = () => {
   const experiences = [
     {
       title: 'Senior DevOps Engineer',
-      company: 'WPP Enterprise Solutions MAP (formerly VML MAP)',
+      company: 'WPP Enterprise Solutions MAP',
       location: 'Copenhagen, Denmark',
       period: 'June 2024 – Present',
       status: 'current',
@@ -117,7 +117,7 @@ const Experience = () => {
                     <div className="terminal-dot terminal-dot-yellow" />
                     <div className="terminal-dot terminal-dot-green" />
                     <span className="ml-4 text-muted-foreground text-xs md:text-sm truncate">
-                      {exp.company.replace(/\s*\(.*\)/, '').toLowerCase().replace(/\s+/g, '-')}.log
+                      {exp.company.toLowerCase().replace(/\s+/g, '-')}.log
                     </span>
                     {exp.status === 'current' && (
                       <span className="ml-auto px-2 py-0.5 text-xs bg-primary/20 text-primary rounded">

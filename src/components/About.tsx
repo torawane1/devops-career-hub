@@ -36,7 +36,7 @@ const About = () => {
                 With a <span className="text-foreground">Master's in Technology Management</span> from Aalborg University and <span className="text-foreground">Bachelor's in Information Technology</span> from Pune University, I bridge the gap between technical excellence and strategic thinking.
               </p>
               <p className="text-muted-foreground">
-                Currently at <span className="text-primary">WPP Enterprise Solutions MAP</span> (formerly VML MAP), I drive infrastructure automation, manage Kubernetes clusters with GitOps, and ensure reliable production releases.
+                Currently at <span className="text-primary">WPP Enterprise Solutions MAP</span>, I drive infrastructure automation, manage Kubernetes clusters with GitOps, and ensure reliable production releases.
               </p>
             </div>
           </div>
