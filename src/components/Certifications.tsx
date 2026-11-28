@@ -1,6 +1,13 @@
 const Certifications = () => {
   const certifications = [
     {
+      name: 'KCSA: Kubernetes and Cloud Native Security Associate',
+      code: 'KCSA',
+      provider: 'The Linux Foundation',
+      issuedDate: 'Nov 3, 2026',
+      expiryDate: 'Nov 2, 2028',
+    },
+    {
       name: 'KCNA: Kubernetes and Cloud Native Associate',
       code: 'KCNA',
       provider: 'The Linux Foundation',
