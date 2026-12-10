@@ -16,6 +16,7 @@ const Navbar = () => {
   const navLinks = [
     { href: '#about', label: 'about' },
     { href: '#experience', label: 'experience' },
+    { href: '#journey', label: 'journey' },
     { href: '#skills', label: 'skills' },
     { href: '#certifications', label: 'certifications' },
     { href: '#projects', label: 'projects' },
@@ -34,7 +35,7 @@ const Navbar = () => {
           </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+          <div className="hidden md:flex items-center gap-5 lg:gap-8">
             {navLinks.map((link) => (
               <a
                 key={link.href}
