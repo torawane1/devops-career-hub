@@ -272,16 +272,6 @@ export const journeyEntries: JourneyEntry[] = [
     category: 'Milestone',
   },
   {
-    id: 'moved-to-salzburg',
-    year: '2021',
-    date: 'Feb 2021',
-    title: 'Moved to Salzburg, Austria',
-    subtitle: 'Salzburg, Austria',
-    description:
-      'Relocated to Salzburg, Austria for the first semester of Master’s studies before moving to Denmark in August 2021.',
-    category: 'Milestone',
-  },
-  {
     id: 'started-masters',
     year: '2021',
     date: 'Feb 2021',
@@ -291,6 +281,16 @@ export const journeyEntries: JourneyEntry[] = [
     description:
       'Started the first semester of Master’s studies at the University of Salzburg in February 2021 before moving to Denmark in August 2021.',
     category: 'Education',
+  },
+  {
+    id: 'moved-to-salzburg',
+    year: '2021',
+    date: 'Feb 2021',
+    title: 'Moved to Salzburg, Austria',
+    subtitle: 'Salzburg, Austria',
+    description:
+      'Relocated to Salzburg, Austria for the first semester of Master’s studies before moving to Denmark in August 2021.',
+    category: 'Milestone',
   },
   {
     id: 'ibm-india-sse',
