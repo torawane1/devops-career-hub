@@ -3,7 +3,6 @@ import Hero from '@/components/Hero';
 import About from '@/components/About';
 import Experience from '@/components/Experience';
 import Journey from '@/components/Journey';
-import Skills from '@/components/Skills';
 import Certifications from '@/components/Certifications';
 import ProjectWork from '@/components/ProjectWork';
 import DevOpsInfrastructure from '@/components/DevOpsInfrastructure';
@@ -23,7 +22,6 @@ const Index = () => {
         <About />
         <Experience />
         <Journey />
-        <Skills />
         <Certifications />
         <ProjectWork />
         <DevOpsInfrastructure />
