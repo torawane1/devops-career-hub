@@ -284,12 +284,12 @@ export const journeyEntries: JourneyEntry[] = [
   {
     id: 'started-masters',
     year: '2021',
-    date: 'Feb 2021 – Feb 2023',
+    date: 'Feb 2021',
     title: 'Started Master’s in Technology Management',
-    organization: 'Aalborg University',
-    subtitle: 'Salzburg, Austria → Aalborg University, Denmark',
+    organization: 'University of Salzburg',
+    subtitle: 'University of Salzburg • Salzburg, Austria',
     description:
-      'Began graduate studies in February 2021 (first semester in Salzburg, Austria) and completed the degree in February 2023.',
+      'Started the first semester of Master’s studies at the University of Salzburg in February 2021 before moving to Denmark in August 2021.',
     category: 'Education',
   },
   {
